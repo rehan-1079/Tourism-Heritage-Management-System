@@ -1,0 +1,6 @@
+PlaceID | PlaceName | City | Category | Description | Rating
+1|Badshahi Mosque|Lahore|General|Badshahi Mosque|5
+2|Minar-e-Pakistan|Lahore|General|Minar-e-Pakistan|4
+3|Faisal Mosque|Islamabad|General|Faisal Mosque|5
+4|Clifton Beach|Karachi|General|Clifton Beach|4
+5|Mazar-e-Quaid|Karachi|General|Mazar-e-Quaid|5

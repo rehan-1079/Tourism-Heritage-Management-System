@@ -1,0 +1,6 @@
+UserID | Role | Username | Password | City | Category
+1|Admin|AimanA|A123|Karachi|
+2|Admin|Aiman|123|Lahore|
+3|Guide|Hareem|123|Islamabad|General
+4|Tourist|Amina|pass123|Karachi|
+5|Tourist|Zukhruf|mypwd|Lahore|
